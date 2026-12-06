@@ -6,6 +6,13 @@ entrenada en simulación y ejecutada a bordo en una Raspberry Pi 5.
 Este repositorio contiene **el programa del robot y la política entrenada**. El diseño
 mecánico (piezas, modelo 3D y modelo de simulación) **no se publica**.
 
+## Videos
+
+| Simulación: SismoBot, búsqueda y rescate con réplicas sísmicas | Robot real: ChaskiBot caminando |
+|---|---|
+| [![SismoBot en simulación](videos/sismobot_simulacion.gif)](videos/sismobot_simulacion.mp4) | [![ChaskiBot real](videos/chaskibot_robot_real.gif)](videos/chaskibot_robot_real.mp4) |
+| [Ver video completo (1 min 12 s)](videos/sismobot_simulacion.mp4) | [Ver video completo (35 s)](videos/chaskibot_robot_real.mp4) |
+
 ## Qué hay aquí
 
 | Carpeta | Contenido |
