@@ -1,0 +1,150 @@
+{
+ "descripcion": "Mapa ID de servo -> articulacion del modelo MuJoCo (bipedo.xml del repo). IDs 1-6 pierna DERECHA = left_* del modelo; 7-12 IZQUIERDA = right_*.",
+ "orden_cadena": [
+  "hip_pitch",
+  "hip_roll",
+  "hip_yaw",
+  "knee",
+  "ankle_roll",
+  "ankle_pitch"
+ ],
+ "notas": [
+  "2048 = postura totalmente erguida. rad_modelo = signo * (pasos - 2048) * 2*pi/4096.",
+  "IDs 1-6 = pierna derecha (left_* de la politica), IDs 7-12 = pierna izquierda (right_*).",
+  "tope_pasos: limites de giro escritos en la EEPROM de cada servo."
+ ],
+ "servos": {
+  "1": {
+   "articulacion": "left_hip_pitch_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1446,
+    2725
+   ],
+   "pose_inicial_politica_pasos": 1852
+  },
+  "2": {
+   "articulacion": "left_hip_roll_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1956,
+    2823
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "3": {
+   "articulacion": "left_hip_yaw_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": 1,
+   "tope_pasos": [
+    1745,
+    2550
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "4": {
+   "articulacion": "left_knee_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1027,
+    2125
+   ],
+   "pose_inicial_politica_pasos": 1657
+  },
+  "5": {
+   "articulacion": "left_ankle_roll_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1472,
+    2629
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "6": {
+   "articulacion": "left_ankle_pitch_joint",
+   "pierna": "derecha",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1549,
+    2837
+   ],
+   "pose_inicial_politica_pasos": 2244
+  },
+  "7": {
+   "articulacion": "right_hip_pitch_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": 1,
+   "tope_pasos": [
+    1371,
+    2650
+   ],
+   "pose_inicial_politica_pasos": 2244
+  },
+  "8": {
+   "articulacion": "right_hip_roll_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1273,
+    2140
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "9": {
+   "articulacion": "right_hip_yaw_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": 1,
+   "tope_pasos": [
+    1546,
+    2351
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "10": {
+   "articulacion": "right_knee_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": 1,
+   "tope_pasos": [
+    1971,
+    3069
+   ],
+   "pose_inicial_politica_pasos": 2439
+  },
+  "11": {
+   "articulacion": "right_ankle_roll_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": -1,
+   "tope_pasos": [
+    1467,
+    2624
+   ],
+   "pose_inicial_politica_pasos": 2048
+  },
+  "12": {
+   "articulacion": "right_ankle_pitch_joint",
+   "pierna": "izquierda",
+   "posicion_inicial_erguido": 2048,
+   "signo": 1,
+   "tope_pasos": [
+    1259,
+    2547
+   ],
+   "pose_inicial_politica_pasos": 1852
+  }
+ }
+}

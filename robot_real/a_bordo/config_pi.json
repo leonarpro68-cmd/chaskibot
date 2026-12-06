@@ -1,0 +1,34 @@
+{
+  "puerto": "/dev/ttyACM0",
+  "i2c_bus": 1,
+  "ejes_imu": {
+    "x": "-y",
+    "y": "+x",
+    "z": "+z"
+  },
+  "imu_calibrada": true,
+  "imu_gravedad_nivelada": [-0.0021, -0.0200, -0.9998],
+  "velocidad_max": {
+    "adelante": 0.35,
+    "atras": 0.2,
+    "lateral": 0.15,
+    "giro": 0.8
+  },
+  "inclinacion_max_grados": 45,
+  "voltaje_min": 10.5,
+  "velocidad_servo": 0,
+  "mando": {
+    "adelante": {
+      "eje": "ABS_Y",
+      "signo": -1
+    },
+    "izquierda": {
+      "eje": "ABS_X",
+      "signo": -1
+    },
+    "giro": {
+      "eje": "ABS_RX",
+      "signo": -1
+    }
+  }
+}
